@@ -14,7 +14,7 @@ Open lab08.ipynb, select the python environment, ensure you have installed all t
 ## Hardware
 GPU: Tesla T4
 
-Total: Time:
+Total: Time: 457.54 seconds
 
 ## Prediction (written before running piece 2)
 I expect WGAN-GP to have higher recall and more evenly distributed digit counts. The standard GAN may generate fewer types of digits due to mode collapse. This is because WGAN-GP provides more stable gradients, helping the generator learn a wider variety of digits.
